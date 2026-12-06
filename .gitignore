@@ -1,0 +1,36 @@
+﻿# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.mexw64
+*.mexmaci64
+*.mexa64
+
+# Simulink generated files
+slprj/
+**/slprj/
+sccprj/
+**/sccprj/
+*_slrt_rtw/
+*_ert_rtw/
+*_grt_rtw/
+codegen/
+
+# Temporary and cache files
+cache/
+**/cache/
+*.log
+*.tmp
+*.lock
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# MATLAB user-specific files
+*.prj.user
+
+# Backup files
+*.backup
